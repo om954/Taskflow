@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/theme.ts","./src/api/axios.ts","./src/components/logout.tsx","./src/context/authcontext.tsx","./src/pages/dashboard.tsx","./src/pages/login.tsx","./src/pages/projectboard.tsx","./src/pages/register.tsx","./src/store/hooks.ts","./src/store/index.ts","./src/store/slices/authslice.ts"],"version":"5.9.3"}
